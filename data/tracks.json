@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "lastUpdated": "2026-12-06T13:07:36.205Z"
+    "lastUpdated": "2026-12-07T18:11:37.681Z"
   },
   "butterbarnhoedown": {
     "id": "butterbarnhoedown",
@@ -40375,7 +40375,7 @@
     "placeholderId": "SparksSong:sid_placeholder_886",
     "releaseYear": 2023,
     "bpm": 93,
-    "duration": 178,
+    "duration": 235,
     "trackNumber": null,
     "difficulty": {
       "vocals": 5,
@@ -40413,7 +40413,7 @@
     "activeDate": "2026-12-06T13:00:00.000Z",
     "locale": "en-US",
     "templateName": "track",
-    "lastModified": "2026-12-01T20:17:45.325Z",
+    "lastModified": "2026-12-07T17:34:01.817Z",
     "catalogTitle": "saikyomegami",
     "previewId": "942bdc81-0524-4d8a-bd58-bf14d368ef3c"
   },
