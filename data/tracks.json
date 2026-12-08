@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "lastUpdated": "2026-12-07T18:11:37.681Z"
+    "lastUpdated": "2026-12-08T15:09:03.957Z"
   },
   "butterbarnhoedown": {
     "id": "butterbarnhoedown",
@@ -30249,9 +30249,7 @@
     "lipSyncAssetUrl": "https://cdn2.unrealengine.com/readyforit-e6871f6dbcfe.lad",
     "chartUrl": "https://cdn2.unrealengine.com/9wodo2vwul2zmhyj-8cca7641be4a.dat",
     "genres": [],
-    "gameplayTags": [
-      "Licensed"
-    ],
+    "gameplayTags": [],
     "musicMomentOffset": null,
     "newUntilDate": "2025-12-01T00:00:00.000Z",
     "albumArt": "https://cdn2.unrealengine.com/mbykiqqiribdeorl-512x512-5b3f50878f75.jpg",
@@ -30264,7 +30262,7 @@
     "activeDate": "2025-11-29T20:00:00.000Z",
     "locale": "en-US",
     "templateName": "track",
-    "lastModified": "2026-04-24T17:12:45.469Z",
+    "lastModified": "2026-12-08T14:39:29.560Z",
     "catalogTitle": "readyforit",
     "previewId": "528a2501-243d-4881-b017-3bbcc0ce925c"
   },
