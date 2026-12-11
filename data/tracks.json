@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "lastUpdated": "2026-12-11T18:12:57.823Z"
+    "lastUpdated": "2026-12-11T20:10:29.409Z"
   },
   "butterbarnhoedown": {
     "id": "butterbarnhoedown",
@@ -39835,7 +39835,7 @@
     "drumsStartingInstrument": "Drum",
     "guitarStartingInstrument": "Keyboard",
     "lipSyncAssetUrl": "https://cdn2.unrealengine.com/wellerman-8ab0bc4f161a.lad",
-    "chartUrl": "https://cdn2.unrealengine.com/rgjjy19lwa0pucgr-ee7068c8816f.dat",
+    "chartUrl": "https://cdn2.unrealengine.com/tmt6iyohkpsq2hjl-beb10f74c25b.dat",
     "genres": [],
     "gameplayTags": [],
     "musicMomentOffset": 50,
@@ -39850,7 +39850,7 @@
     "activeDate": "2026-11-22T13:30:00.000Z",
     "locale": "en-US",
     "templateName": "track",
-    "lastModified": "2026-11-18T13:26:23.193Z",
+    "lastModified": "2026-12-11T19:19:26.557Z",
     "catalogTitle": "wellerman",
     "previewId": "f9d74678-f9be-4044-9db0-9da3a7a86e6e"
   },
