@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "lastUpdated": "2026-12-16T18:09:43.772Z"
+    "lastUpdated": "2026-12-16T19:06:02.090Z"
   },
   "butterbarnhoedown": {
     "id": "butterbarnhoedown",
@@ -41128,56 +41128,5 @@
     "lastModified": "2026-12-16T17:50:42.157Z",
     "catalogTitle": "naughtylist",
     "previewId": "79dc8bd8-5927-4cce-b586-73fb68e5ea8c"
-  },
-  "whativedone": {
-    "id": "whativedone",
-    "shortname": "whativedone",
-    "song": "What I've Done",
-    "artist": "Linkin Park",
-    "album": "",
-    "placeholderId": "SparksSong:sid_placeholder_922",
-    "releaseYear": 2007,
-    "bpm": 120,
-    "duration": 209,
-    "trackNumber": null,
-    "difficulty": {
-      "vocals": 2,
-      "guitar": 2,
-      "bass": 1,
-      "drums": 3,
-      "plasticVocals": 2,
-      "plasticGuitar": 1,
-      "plasticBass": 1,
-      "plasticDrums": 3
-    },
-    "key": "G",
-    "mode": "Minor",
-    "jamLoopMnemonicCode": "2266-8803-9219",
-    "leaderboardEventId": "f812d89a-e9d5-4d02-ba94-6abfe33817ea",
-    "isrc": null,
-    "esrbRating": "E",
-    "tapVocalsStartingInstrument": "Vocals",
-    "bassStartingInstrument": "Bass",
-    "drumsStartingInstrument": "Drum",
-    "guitarStartingInstrument": "Guitar",
-    "lipSyncAssetUrl": "https://cdn2.unrealengine.com/whativedone-e8268bc9d1b6.lad",
-    "chartUrl": "https://cdn2.unrealengine.com/q3nwroggmm5zka5k-d977ca049e80.dat",
-    "genres": [],
-    "gameplayTags": [],
-    "musicMomentOffset": null,
-    "newUntilDate": "2027-01-03T00:00:00.000Z",
-    "albumArt": "https://cdn2.unrealengine.com/c1lpblj46hgapdje-512x512-da91e32c111f.jpg",
-    "questThumbnail": null,
-    "stageMood": null,
-    "animationGenre": null,
-    "countInDuration": null,
-    "trackType": "SparkTrack",
-    "noIndex": false,
-    "activeDate": "2026-07-29T14:05:00.000Z",
-    "locale": "en-US",
-    "templateName": "track",
-    "lastModified": "2026-12-16T18:00:31.674Z",
-    "catalogTitle": "whativedone",
-    "previewId": "86c3bd6d-07ad-43b9-a6ad-e14699e2c85d"
   }
 }
